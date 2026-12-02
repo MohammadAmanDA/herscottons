@@ -1,6 +1,28 @@
 {
-  "fetchedAt": "2026-12-01T22:55:54.380Z",
+  "fetchedAt": "2026-12-02T21:48:03.663Z",
   "posts": [
+    {
+      "id": "18353814931264761",
+      "permalink": "https://www.instagram.com/p/DgZZzI8mhVM/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-01T07:05:45+0000",
+      "caption": "Ganga · top · premium pure wool pashmina printed with hand work, button work, schiffli embroidery lace on daman & sleeves. · bottom · premium pure wool pashmina solid color.…",
+      "alt": "Ganga · top · premium pure wool pashmina printed with hand work, button work, schiffli embroidery lace on daman & sleeves",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18353814931264761-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18353814931264761-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAQBQCdASoUABsAPu1ur1IppiQiqAgBMB2JaAC7BAgAfCety8N7HLpItsReGrNP3zJkAPfdkkz/7+jaQ4Fa3HUuLknG1WpnKjzxoqH64HMqZ26n6yRoqnLgm+LPpAQe+MJmq/J7iogi3yWqPeic1gLIp643Wjfd6Z2wcGsHAr+5O+82WzbuIJyEjIa6zPqx+iRxryfRw7JRbKrAsL4OcMOE9eZ855v1dX7iqnm7YDCQOgQs1F2wHXJcJbl9zYy5EkoR29Rz0AAAAA=="
+    },
     {
       "id": "18047282867836539",
       "permalink": "https://www.instagram.com/p/DgXrPi4n3u8/",
@@ -110,28 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoUABQAPu1orVCppaQiqAqpMB2JZQDBzBCuVO8/zsKjmHCqT6T8ZEwAAP7DVI8kMPJZaPG5JCF/MbSBwEqN9fEs8f6x0dXQ4BE/NOUMOlnr8C9uk3dhKjJJUoKdr31pNkShdg6aMSO9XgntBEaDFNVX5AOEM2cXwcqAAA=="
-    },
-    {
-      "id": "18120832910098996",
-      "permalink": "https://www.instagram.com/p/DgSLjG1H4cr/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-11-28T11:46:33+0000",
-      "caption": "Top:- viscose pashmina with hand work bottom:- viscose pashmina dyed dupatta:- premium shawl printed",
-      "alt": "Top:- viscose pashmina with hand work bottom:- viscose pashmina dyed dupatta:- premium shawl printed",
-      "width": 999,
-      "height": 712,
-      "aspect": 1.4031,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18120832910098996-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18120832910098996-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASoUAA4APu1iqU2ppaOiMAgBMB2JYgCdAdwA0kjjxsHlac7a/ctiAAD+1iVX06wogIn7AuJ1r7NmuMlivnY510QID5UwtS06jxxLt3iSGkUuk1JhVN8rNvscEP2e0uzDSHRelKFsHtfmNJPL3vuDJ2Chd6h542wRHrVkaiq+gB+/BhcnQKYQlUAA"
     }
   ]
 }
