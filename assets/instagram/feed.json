@@ -1,6 +1,50 @@
 {
-  "fetchedAt": "2026-12-07T08:41:54.183Z",
+  "fetchedAt": "2026-12-08T02:24:02.838Z",
   "posts": [
+    {
+      "id": "18240023734322428",
+      "permalink": "https://www.instagram.com/p/DgpaL6WE6sd/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-07T12:16:59+0000",
+      "caption": "Top:-gaji silk discharge with fancy hand work* *bottom:-riyon solid* *dupatta:-muslin silk digital printed*",
+      "alt": "Top:-gaji silk discharge with fancy hand work* *bottom:-riyon solid* *dupatta:-muslin silk digital printed*",
+      "width": 1000,
+      "height": 710,
+      "aspect": 1.4085,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18240023734322428-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18240023734322428-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBACdASoUAA4APu1iqU2ppaOiMAgBMB2JbACdMoACs108qBP47C7EAAD+Ctkl8sGiseqvDZmc+PGFLTU2+S4tVApWRty3o5XHBNrle91+w7Syx251rM3E4OI3JbuG6r53sHMfB+S/LuKyE3LzsMsn9BlA0li3DQ6+kh4oiX4g2b2d+AuQu9Ggq2WfTZgD0glaTKjfCMe3kHL2yJm9gdoqL+QbJjKgAAA="
+    },
+    {
+      "id": "18135443315504544",
+      "permalink": "https://www.instagram.com/p/DgpUZLGE2oY/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-07T11:26:22+0000",
+      "caption": "Premium Georgette Fabric Suit ,Hand embroidery done to create colorful flower design with Shiffon Dupatta",
+      "alt": "Premium Georgette Fabric Suit ,Hand embroidery done to create colorful flower design with Shiffon Dupatta",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18135443315504544-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18135443315504544-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAwCdASoUABsAPu1srFEppaQiqAqpMB2JZACuHBWcWAAA/uzLxjP9xq8Wfd+tAevg5XZ2mbRRdXjDoyvHdbBKXpJtyTocK0USbrMpxFMgAA=="
+    },
     {
       "id": "17984242179132273",
       "permalink": "https://www.instagram.com/p/Dgm1LBxHwei/",
@@ -21,7 +65,7 @@
           "file": "17984242179132273-960.webp"
         }
       ],
-      "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACwBQCdASoUABsAPu1sqk8ppiOiMBgIATAdiWoAsR80QpgJTvM6HHgF0WO0NMuxPmhj2+u4PAAAzc9JZx6/QDN0gbcfRiebCnKoRb3jXI409QdN75TKHHCnuTgatZBjKz076YS3Vrv/dC1SnciMksLXqSRdK3r2Vsabf9zd4r3ht1dvtCRgDIhQfsKKL+gsO/7o7OtZhRUuFY0Aen0Thcq9EM9lTR7v8uTYZ/QcNHezEhxnpkUfhvHzHVpuIAAA"
+      "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADQBQCdASoUABsAPu1oqk8ppiOiMBgIATAdiWoAsR80QpgPzU5uP3/RwaqBb9fjR2rZloY97bXQAM3PSWcev0AzdIG3H0YnrFw6gAjrsSK5JihXpb6QOWKixPukjfLbXRW8fTTCW6td/7oWqU56+YHBV1+p6uvN0k5dBb2Pe62yAMYbZ3ERo94SfieZBzRrSsyK7ujdIpdVDwaBsxIu6RAwnuMEM//ydtHKn0QZsHlpgWQs5a1wb0qCQ91Az2y1iSuR/gAA"
     },
     {
       "id": "18003310410022131",
@@ -88,50 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoUABkAPu1qr1CppaQiqAqpMB2JQBYdgcfJuiV/59vCa0PNv8qxW0oru2AA/sDUR+Qgp9X0CiipHEg/hCHi094PKGzmC2P+m48A6PSWsy4fE/yxt3KIOBxGr9JNDZvcgjRzFypt/4/FhRfDbKlael16JEVyMRwCOMpbQH4jYlZAZY4DiFkY4K/PcaH+vEbx00qhQTgAAAA="
-    },
-    {
-      "id": "18122085196954444",
-      "permalink": "https://www.instagram.com/p/DgmT0RviDr9/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-06T07:23:37+0000",
-      "caption": "Kani jamdani suits",
-      "alt": "Kani jamdani suits",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18122085196954444-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18122085196954444-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBQCdASoUABsAPu1oqk8ppiOiMBgIATAdiWMAuxULwDO0RQFr55nLeP12b5vHUYL6QQAA/p71afya2zfmT1WvcSWDZdAyljYjhbAk4OyK9bPzVUqhWf4bQE5JbIFLGCb163IYRucImIH5umRCMLM1c1S9zvBUMzPkwzwdt5Fn1qsfFqD/ynAYqIM1QtfPbqzJc26k/dZLCsUxhxAAAA=="
-    },
-    {
-      "id": "18081491726731400",
-      "permalink": "https://www.instagram.com/p/DgmMHH7HxO7/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-06T06:16:17+0000",
-      "caption": "Kanji jamdani suits",
-      "alt": "Kanji jamdani suits",
-      "width": 893,
-      "height": 1000,
-      "aspect": 0.893,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18081491726731400-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18081491726731400-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBQCdASoUABcAPu1qr1CppaQiqAqpMB2JZQDG9AixuFwGN9xLZ9+T8SOp20sR4B6YAAD+v/WRwB2c2jU5NhSWE0vz3fO55w592OgFMIBj64pECGiagPuazDuf7k/bkd5QiLpCDWF0yYghYj1kwHFjvKIGJ3IcO8lW6j9MJ1YJV57cjFEi35vf8q6XLQ1iihePbiLF/GR7F5/SVwtIppXAAAA="
     }
   ]
 }
