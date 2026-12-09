@@ -1,6 +1,50 @@
 {
-  "fetchedAt": "2026-12-09T01:58:17.249Z",
+  "fetchedAt": "2026-12-09T18:09:27.533Z",
   "posts": [
+    {
+      "id": "18118729952130217",
+      "permalink": "https://www.instagram.com/p/DgugB7sP-SZ/",
+      "type": "IMAGE",
+      "timestamp": "2026-12-09T11:44:22+0000",
+      "caption": "Semi Maheshwari silk suits",
+      "alt": "Semi Maheshwari silk suits",
+      "width": 785,
+      "height": 1000,
+      "aspect": 0.785,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18118729952130217-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18118729952130217-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwBACdASoUABoAPu1qqVAppiOiqA1RMB2JQBYdga3aRN2mMK7YqhVmDz+4+9RAANyKriVuYV4cCASdhvNuuQr9xd47edlqCexAOGilcfUY5w8Y3YMGHEwEIwC38eii33vO0bSp24yQPMUN2GbWg0PHijaDTMtR0Hh1RTRwp2IbfBIAAAA="
+    },
+    {
+      "id": "18060057338586727",
+      "permalink": "https://www.instagram.com/p/DguI8ccGhvT/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-09T08:22:32+0000",
+      "caption": "Top:* viscos pashmina digital print with heavy khatli work.* *Bottom:* viscos pashmina solid* *Dupatta:*viscos woollen showl with digital print*",
+      "alt": "Top:* viscos pashmina digital print with heavy khatli work",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18060057338586727-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18060057338586727-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASoUABsAPu1or1AppaQiqAqpMB2JYgDE2BDRQQZgk8NK9OUFprScNL8Vp5h6QAD+6+MTRzPyDLgB7uOA+8GPLmn3gdOUEaJAfHCZ6lg19soE9fYlKUXKmxSsHffMO0CqnrbjMi/vXMwSc8Np9eL4RXkrnwXK1P5IwNylrAAA"
+    },
     {
       "id": "18037655384910124",
       "permalink": "https://www.instagram.com/p/DgreFF5Gs7u/",
@@ -88,50 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAwCdASoUABsAPu1srFEppaQiqAqpMB2JZACuHBWcWAAA/uzLxjP9xq8Wfd+tAevg5XZ2mbRRdXjDoyvHdbBKXpJtyTocK0USbrMpxFMgAA=="
-    },
-    {
-      "id": "17984242179132273",
-      "permalink": "https://www.instagram.com/p/Dgm1LBxHwei/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-06T12:15:04+0000",
-      "caption": "Handloom chanderi silk jamdani suits",
-      "alt": "Handloom chanderi silk jamdani suits",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "17984242179132273-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "17984242179132273-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACwBQCdASoUABsAPu1sqk8ppiOiMBgIATAdiWoAsR80QpgJTvM6HHgF0WO0NMuxPmhj2+u4PAAAzc9JZx6/QDN0gbcfRiebCnKoRb3jXI409QdN75TKHHCnuTgatZBjKz076YS3Vrv/dC1SnciMksLXqSRdK3r2Vsabf9zd4r3ht1dvtCRgDIhQfsKKL+gsO/7o7OtZhRUuFY0Aen0Thcq9EM9lTR7v8uTYZ/QcNHezEhxnpkUfhvHzHVpuIAAA"
-    },
-    {
-      "id": "18003310410022131",
-      "permalink": "https://www.instagram.com/p/Dgmxqbxk7RB/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-06T11:44:25+0000",
-      "caption": "Glaze cotton bandhej suits with mirror work",
-      "alt": "Glaze cotton bandhej suits with mirror work",
-      "width": 750,
-      "height": 999,
-      "aspect": 0.7508,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18003310410022131-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18003310410022131-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAABQBQCdASoUABsAPu1qq1EppaOiqAqpMB2JbACxHw6BIXsgMRhjxcBkpe+nfCe0UbPCEgAA4ll3m7aLBhmsK3gjO5QydgSS7QDuwJyb+BAj85DA2JQXCpBJ+egC7FoTM6n7w9g8FfOMhyI52IJNJ6KZpWV+uAyu1lB8X9DlaNB2W36et1WWEYfHTt0YtoxToUQFwGCE9GL8QMRGF/ZnquvVYnYsX64/ngHnKfrzVXhvTna8aRGGhGEMWkJN8rzwkNid9BH2kwJFQbM3U0Z+pGUDVa05qTcTLiyGdRZSoAA="
     }
   ]
 }
