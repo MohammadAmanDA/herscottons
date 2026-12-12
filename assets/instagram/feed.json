@@ -1,6 +1,50 @@
 {
-  "fetchedAt": "2026-12-10T08:55:21.929Z",
+  "fetchedAt": "2026-12-12T01:42:46.927Z",
   "posts": [
+    {
+      "id": "18187260022380165",
+      "permalink": "https://www.instagram.com/p/DgxNTZZk8-E/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-10T12:58:20+0000",
+      "caption": "Ganga · top · premium pure pashmina solid color with embroidery, solid border on daman & sleeves. · bottom · premium pure pashmina solid color. · dupatta · premium pure woven…",
+      "alt": "Ganga · top · premium pure pashmina solid color with embroidery, solid border on daman & sleeves",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18187260022380165-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18187260022380165-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoUABsAPu1sqlGppaOiqAqpMB2JZQDKtBEl73UuaWgHcOFuRmRWhQEAAP7m6d21PARMZCtUJhMKYQb2r1SpRT1WrXpJE4ao+cNh2zobDKOWmeh3wqFFMUeL8KNbddkrmo9FdDxqW5qh+aSL9BCbzI+3cqZ1DsmMRLt0yujcoj7u5TIx3ID9+ldtdAYylDYOeeLKYEyC4vNAAAAA"
+    },
+    {
+      "id": "18084071093386630",
+      "permalink": "https://www.instagram.com/p/Dgwox2PiNXl/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-10T07:39:11+0000",
+      "caption": "Irani print winter suits",
+      "alt": "Irani print winter suits",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18084071093386630-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18084071093386630-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBQCdASoUABsAPu1sq1EppiOiqAqpMB2JQBmQ4AAcjao9lEiIndglk027ekrrDMUXxcs4AP7F3kq9CHaHJPztWxZdEs0ZXzXs8qjZdDjMVPO0O+4giuhoVdRpBYURxBsAo8Zw6U9XXnalswuOny4AgPgvVksmjLxoIG6GoDkdSlMghmNX8mf3MBP6tAyhYrwBuSWp84FgER+cE+1NSlS/1G9wvggwIt8hcivlGHv45TWHDxjahS1htO97njTwKoAAAA=="
+    },
     {
       "id": "18118729952130217",
       "permalink": "https://www.instagram.com/p/DgugB7sP-SZ/",
@@ -88,50 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBQCdASoUABYAPu1sqlEppaOiqAqpMB2JZQDH5A/QLlQhOyAYFYcU4h3/GcznzDAFC+JBQAD+iA+p68E9YPuOPcAZSLoKRBc07ped2igKnR/MOV17t/V1jtNVWNSTj1MhufM9qITZNIRTw7YXkSU6cAhvd3BSN+2s9wAsk30SpC1045C70XLeRzp9oDSj3YNXhVtGetGf8eGMnKKKnBtiBuEWCAAA"
-    },
-    {
-      "id": "18240023734322428",
-      "permalink": "https://www.instagram.com/p/DgpaL6WE6sd/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-07T12:16:59+0000",
-      "caption": "Top:-gaji silk discharge with fancy hand work* *bottom:-riyon solid* *dupatta:-muslin silk digital printed*",
-      "alt": "Top:-gaji silk discharge with fancy hand work* *bottom:-riyon solid* *dupatta:-muslin silk digital printed*",
-      "width": 1000,
-      "height": 710,
-      "aspect": 1.4085,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18240023734322428-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18240023734322428-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBACdASoUAA4APu1iqU2ppaOiMAgBMB2JbACdMoACs108qBP47C7EAAD+Ctkl8sGiseqvDZmc+PGFLTU2+S4tVApWRty3o5XHBNrle91+w7Syx251rM3E4OI3JbuG6r53sHMfB+S/LuKyE3LzsMsn9BlA0li3DQ6+kh4oiX4g2b2d+AuQu9Ggq2WfTZgD0glaTKjfCMe3kHL2yJm9gdoqL+QbJjKgAAA="
-    },
-    {
-      "id": "18135443315504544",
-      "permalink": "https://www.instagram.com/p/DgpUZLGE2oY/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-07T11:26:22+0000",
-      "caption": "Premium Georgette Fabric Suit ,Hand embroidery done to create colorful flower design with Shiffon Dupatta",
-      "alt": "Premium Georgette Fabric Suit ,Hand embroidery done to create colorful flower design with Shiffon Dupatta",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18135443315504544-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18135443315504544-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAwCdASoUABsAPu1srFEppaQiqAqpMB2JZACuHBWcWAAA/uzLxjP9xq8Wfd+tAevg5XZ2mbRRdXjDoyvHdbBKXpJtyTocK0USbrMpxFMgAA=="
     }
   ]
 }
