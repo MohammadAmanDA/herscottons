@@ -1,6 +1,72 @@
 {
-  "fetchedAt": "2026-12-12T01:42:46.927Z",
+  "fetchedAt": "2026-12-12T19:54:42.692Z",
   "posts": [
+    {
+      "id": "18076309439499533",
+      "permalink": "https://www.instagram.com/p/Dg2rYyHn7BB/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-12T15:57:25+0000",
+      "caption": "Semi pashmina suits",
+      "alt": "Semi pashmina suits",
+      "width": 888,
+      "height": 1000,
+      "aspect": 0.888,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18076309439499533-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18076309439499533-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwBQCdASoUABcAPuFUpU2opCOiN/qoARAcCWQAnTNVw3f7zhhnCTNIm/PLSkfzP4b1LJQAAOAWVONpTO/l0yth1A0cpIaybuphTQUpXDz1Jzw0XyuHbxlOc4paq/pPTd85y7mO8mR1eq9CPJHVSqIl1+XeDA+Zti/bAAAA"
+    },
+    {
+      "id": "18092513153322595",
+      "permalink": "https://www.instagram.com/p/Dg2MZVyn_-V/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-12T11:26:37+0000",
+      "caption": "Fine quality cotton suits",
+      "alt": "Fine quality cotton suits",
+      "width": 886,
+      "height": 1000,
+      "aspect": 0.886,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18092513153322595-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18092513153322595-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQBACdASoUABcAPu1mqk8ppaOiKA1RMB2JQBOma0eBACZeHR3wV/SWpw54f+zgAAD8WIOLt8Xyzsdx1RCA/rkWDrQyjdIp4shZAGq8J/6+thZwMKOd5A7iOm87vt0q/CBGuEBVxgkPKv5ZbAiNFScxNb6aBeoAwfs2jzoAAAA="
+    },
+    {
+      "id": "17957191440359216",
+      "permalink": "https://www.instagram.com/p/Dg1wcdsn0Op/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-12T07:22:22+0000",
+      "caption": "Corduroy suits with muslin dupatta",
+      "alt": "Corduroy suits with muslin dupatta",
+      "width": 856,
+      "height": 999,
+      "aspect": 0.8569,
+      "variants": [
+        {
+          "width": 480,
+          "file": "17957191440359216-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "17957191440359216-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASoUABcAPu1qr1CppaQiqAqpMB2JQBOgAkXmw+fxO/JH6aHGxXerQpUGd16OAADN+L6eylh6ly5r1WwCv+QEEylfNwZ25L5p7Yc28E4ajHQvOSBhXzdg7HEiCxQbCcM2rkRs9sshuKrrax90H/ueIl9qlnoGD1wBH4Aud4AA"
+    },
     {
       "id": "18187260022380165",
       "permalink": "https://www.instagram.com/p/DgxNTZZk8-E/",
@@ -66,72 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwBACdASoUABoAPu1qqVAppiOiqA1RMB2JQBYdga3aRN2mMK7YqhVmDz+4+9RAANyKriVuYV4cCASdhvNuuQr9xd47edlqCexAOGilcfUY5w8Y3YMGHEwEIwC38eii33vO0bSp24yQPMUN2GbWg0PHijaDTMtR0Hh1RTRwp2IbfBIAAAA="
-    },
-    {
-      "id": "18060057338586727",
-      "permalink": "https://www.instagram.com/p/DguI8ccGhvT/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-09T08:22:32+0000",
-      "caption": "Top:* viscos pashmina digital print with heavy khatli work.* *Bottom:* viscos pashmina solid* *Dupatta:*viscos woollen showl with digital print*",
-      "alt": "Top:* viscos pashmina digital print with heavy khatli work",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18060057338586727-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18060057338586727-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASoUABsAPu1or1AppaQiqAqpMB2JYgDE2BDRQQZgk8NK9OUFprScNL8Vp5h6QAD+6+MTRzPyDLgB7uOA+8GPLmn3gdOUEaJAfHCZ6lg19soE9fYlKUXKmxSsHffMO0CqnrbjMi/vXMwSc8Np9eL4RXkrnwXK1P5IwNylrAAA"
-    },
-    {
-      "id": "18037655384910124",
-      "permalink": "https://www.instagram.com/p/DgreFF5Gs7u/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-08T07:29:29+0000",
-      "caption": "Ahmadabadi cotton dupatta suits",
-      "alt": "Ahmadabadi cotton dupatta suits",
-      "width": 844,
-      "height": 999,
-      "aspect": 0.8448,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18037655384910124-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18037655384910124-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBQCdASoUABgAPu1srVEppaQiqAqpMB2JZAC7MwTG+BHv5DpFyCVH5LOGokQHy55Nu/k9gAD2XoxnEGpMvwkOftcVNMn5jPtLVEioXL4yx4hm47ohNorOsDS4ddOdxaPmGSlUb2ETiB78l4gK3eBv37/Z31zTp5dAVdT4NrzsVjS0ysmhp+q/mPhJMoBZHiKXgHvrXhyP/hz+a6d6bwKzl7ScQAAA"
-    },
-    {
-      "id": "17935718265164428",
-      "permalink": "https://www.instagram.com/p/DgrcbFXGjSv/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-08T07:15:01+0000",
-      "caption": "Ahmadabadi cotton dupatta suits",
-      "alt": "Ahmadabadi cotton dupatta suits",
-      "width": 898,
-      "height": 1000,
-      "aspect": 0.898,
-      "variants": [
-        {
-          "width": 480,
-          "file": "17935718265164428-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "17935718265164428-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBQCdASoUABYAPu1sqlEppaOiqAqpMB2JZQDH5A/QLlQhOyAYFYcU4h3/GcznzDAFC+JBQAD+iA+p68E9YPuOPcAZSLoKRBc07ped2igKnR/MOV17t/V1jtNVWNSTj1MhufM9qITZNIRTw7YXkSU6cAhvd3BSN+2s9wAsk30SpC1045C70XLeRzp9oDSj3YNXhVtGetGf8eGMnKKKnBtiBuEWCAAA"
     }
   ]
 }
