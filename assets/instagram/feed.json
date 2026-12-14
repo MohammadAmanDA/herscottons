@@ -1,6 +1,50 @@
 {
-  "fetchedAt": "2026-12-13T08:46:53.343Z",
+  "fetchedAt": "2026-12-14T03:53:39.669Z",
   "posts": [
+    {
+      "id": "17967467460240365",
+      "permalink": "https://www.instagram.com/p/Dg46NGGn5NI/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-13T12:45:23+0000",
+      "caption": "Jamdani suits",
+      "alt": "Jamdani suits",
+      "width": 925,
+      "height": 1000,
+      "aspect": 0.925,
+      "variants": [
+        {
+          "width": 480,
+          "file": "17967467460240365-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "17967467460240365-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAADQBQCdASoUABYAPu1sqlEppaOiqAqpMB2JbACdMoR5jzVxVbcwBU+IXV2WpX2dDP/A0rkSL+OMAPa10QJQXs7RbNsUNykdrW3UGJjAC+1kH5w/kP2uafxkZngZv7MMPIzuIQW1z0i29fSnHKD4VNYpvejeoZiLt9M55AzSd6OGar4FdN/29aeBvI12mfSMAVIjjMtA8XbxUCXmSD3t+kaBV4pU8LF5TEo3N0Sau/adaichyWfyesV1Q1RoM+sKlE7JZuUS0joTu+wwSaAoJm9TnVSY0Dt0WkMO18mFTgwAAA=="
+    },
+    {
+      "id": "18397848889228392",
+      "permalink": "https://www.instagram.com/p/Dg4XRzMnyxL/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-13T07:40:11+0000",
+      "caption": "Handloom chanderi jamdani suits",
+      "alt": "Handloom chanderi jamdani suits",
+      "width": 753,
+      "height": 1000,
+      "aspect": 0.753,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18397848889228392-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18397848889228392-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBQCdASoUABsAPu1irFAppSQisBgIATAdiWwAuwMsANCSB5HofcW4z/s8tnv1+vFTfJaAAP7jcjLPRGLy/hVqHZsT3ah3V5iGh6+o4nBPn34k2OgC/dkQtTBuSIUcHm2Igtf67v8oue7klLDpQa1a/OTHaq9dgHm0z+Mpg73giGvDBHPQqnVHPpurs13ii4vLHYvB10siQSnC5x5WBAAA"
+    },
     {
       "id": "18076309439499533",
       "permalink": "https://www.instagram.com/p/Dg2rYyHn7BB/",
@@ -88,50 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoUABsAPu1sqlGppaOiqAqpMB2JZQDKtBEl73UuaWgHcOFuRmRWhQEAAP7m6d21PARMZCtUJhMKYQb2r1SpRT1WrXpJE4ao+cNh2zobDKOWmeh3wqFFMUeL8KNbddkrmo9FdDxqW5qh+aSL9BCbzI+3cqZ1DsmMRLt0yujcoj7u5TIx3ID9+ldtdAYylDYOeeLKYEyC4vNAAAAA"
-    },
-    {
-      "id": "18084071093386630",
-      "permalink": "https://www.instagram.com/p/Dgwox2PiNXl/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-10T07:39:11+0000",
-      "caption": "Irani print winter suits",
-      "alt": "Irani print winter suits",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18084071093386630-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18084071093386630-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBQCdASoUABsAPu1sq1EppiOiqAqpMB2JQBmQ4AAcjao9lEiIndglk027ekrrDMUXxcs4AP7F3kq9CHaHJPztWxZdEs0ZXzXs8qjZdDjMVPO0O+4giuhoVdRpBYURxBsAo8Zw6U9XXnalswuOny4AgPgvVksmjLxoIG6GoDkdSlMghmNX8mf3MBP6tAyhYrwBuSWp84FgER+cE+1NSlS/1G9wvggwIt8hcivlGHv45TWHDxjahS1htO97njTwKoAAAA=="
-    },
-    {
-      "id": "18118729952130217",
-      "permalink": "https://www.instagram.com/p/DgugB7sP-SZ/",
-      "type": "IMAGE",
-      "timestamp": "2026-12-09T11:44:22+0000",
-      "caption": "Semi Maheshwari silk suits",
-      "alt": "Semi Maheshwari silk suits",
-      "width": 785,
-      "height": 1000,
-      "aspect": 0.785,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18118729952130217-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18118729952130217-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwBACdASoUABoAPu1qqVAppiOiqA1RMB2JQBYdga3aRN2mMK7YqhVmDz+4+9RAANyKriVuYV4cCASdhvNuuQr9xd47edlqCexAOGilcfUY5w8Y3YMGHEwEIwC38eii33vO0bSp24yQPMUN2GbWg0PHijaDTMtR0Hh1RTRwp2IbfBIAAAA="
     }
   ]
 }
