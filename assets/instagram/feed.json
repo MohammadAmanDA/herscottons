@@ -1,6 +1,28 @@
 {
-  "fetchedAt": "2026-12-14T21:19:20.414Z",
+  "fetchedAt": "2026-12-15T19:42:36.226Z",
   "posts": [
+    {
+      "id": "18082184048724673",
+      "permalink": "https://www.instagram.com/p/Dg9YCDQHzEN/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-15T06:22:58+0000",
+      "caption": "Corduroy suits with muslin dupatta",
+      "alt": "Corduroy suits with muslin dupatta",
+      "width": 958,
+      "height": 1000,
+      "aspect": 0.958,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18082184048724673-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18082184048724673-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASoUABUAPu1wr1KppiQiqAgBMB2JZAC06A+xJK9s0eNq1Kr8XRi5/zy/wAD6gF/gYz6C/0alIGVx1jTYmEvRU7tb7eE9L2iXc9dQZtV6E2NPzKchzMhLIxIkZFvkFDHluiqCjrCUNqwouXR/SIkeZgEA6QRuAChwuBsEGHYFJg79/71LO7MlpqdjhkgAAA=="
+    },
     {
       "id": "18203942341384276",
       "permalink": "https://www.instagram.com/p/Dg7eZVcnyv8/",
@@ -110,28 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwBQCdASoUABcAPuFUpU2opCOiN/qoARAcCWQAnTNVw3f7zhhnCTNIm/PLSkfzP4b1LJQAAOAWVONpTO/l0yth1A0cpIaybuphTQUpXDz1Jzw0XyuHbxlOc4paq/pPTd85y7mO8mR1eq9CPJHVSqIl1+XeDA+Zti/bAAAA"
-    },
-    {
-      "id": "18092513153322595",
-      "permalink": "https://www.instagram.com/p/Dg2MZVyn_-V/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-12T11:26:37+0000",
-      "caption": "Fine quality cotton suits",
-      "alt": "Fine quality cotton suits",
-      "width": 886,
-      "height": 1000,
-      "aspect": 0.886,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18092513153322595-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18092513153322595-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQBACdASoUABcAPu1mqk8ppaOiKA1RMB2JQBOma0eBACZeHR3wV/SWpw54f+zgAAD8WIOLt8Xyzsdx1RCA/rkWDrQyjdIp4shZAGq8J/6+thZwMKOd5A7iOm87vt0q/CBGuEBVxgkPKv5ZbAiNFScxNb6aBeoAwfs2jzoAAAA="
     }
   ]
 }
