@@ -1,6 +1,28 @@
 {
-  "fetchedAt": "2026-12-17T06:16:36.400Z",
+  "fetchedAt": "2026-12-17T15:14:48.064Z",
   "posts": [
+    {
+      "id": "18186908614427996",
+      "permalink": "https://www.instagram.com/p/DhClCbjn_D2/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-17T06:52:49+0000",
+      "caption": "Discover exquisite Premium Hand Block Print Bagru Suits",
+      "alt": "Discover exquisite Premium Hand Block Print Bagru Suits",
+      "width": 1000,
+      "height": 993,
+      "aspect": 1.007,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18186908614427996-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18186908614427996-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwBACdASoUABQAPu1sqlGppaOiqAqpMB2JQAAFiCwYgofVyWaNMUZ0HvnR7zaAAPPAZj3H1XyQE1lD3MQcb+slHOA0OAQFdvVOjoIUq+SlfaYC8FjJATXm1AUkR1Tx9CCVnxI9ZQQ/z5dW8hgTCDJDNAaDEs/e0Hmsqg6eqLyGWqotj9vCsvW+pKG1VFFE8cd/owAA"
+    },
     {
       "id": "18082184048724673",
       "permalink": "https://www.instagram.com/p/Dg9YCDQHzEN/",
@@ -110,28 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBQCdASoUABsAPu1irFAppSQisBgIATAdiWwAuwMsANCSB5HofcW4z/s8tnv1+vFTfJaAAP7jcjLPRGLy/hVqHZsT3ah3V5iGh6+o4nBPn34k2OgC/dkQtTBuSIUcHm2Igtf67v8oue7klLDpQa1a/OTHaq9dgHm0z+Mpg73giGvDBHPQqnVHPpurs13ii4vLHYvB10siQSnC5x5WBAAA"
-    },
-    {
-      "id": "18076309439499533",
-      "permalink": "https://www.instagram.com/p/Dg2rYyHn7BB/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-12T15:57:25+0000",
-      "caption": "Semi pashmina suits",
-      "alt": "Semi pashmina suits",
-      "width": 888,
-      "height": 1000,
-      "aspect": 0.888,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18076309439499533-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18076309439499533-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwBQCdASoUABcAPuFUpU2opCOiN/qoARAcCWQAnTNVw3f7zhhnCTNIm/PLSkfzP4b1LJQAAOAWVONpTO/l0yth1A0cpIaybuphTQUpXDz1Jzw0XyuHbxlOc4paq/pPTd85y7mO8mR1eq9CPJHVSqIl1+XeDA+Zti/bAAAA"
     }
   ]
 }
