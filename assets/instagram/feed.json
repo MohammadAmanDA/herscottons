@@ -1,137 +1,137 @@
 {
-  "fetchedAt": "2026-12-19T05:31:02.524Z",
+  "fetchedAt": "2026-12-19T19:54:43.676Z",
   "posts": [
     {
-      "id": "18137418188502904",
-      "permalink": "https://www.instagram.com/p/DhDe3UknxR1/",
+      "id": "18204258826384657",
+      "permalink": "https://www.instagram.com/p/DhIZWdyHxW2/",
       "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-17T15:18:07+0000",
-      "caption": "Modal silk ajrakh handblock gharchola suits",
-      "alt": "Modal silk ajrakh handblock gharchola suits",
+      "timestamp": "2026-12-19T13:06:09+0000",
+      "caption": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves. · bottom · premium pure pashmina solid color.…",
+      "alt": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves",
       "width": 750,
       "height": 1000,
       "aspect": 0.75,
       "variants": [
         {
           "width": 480,
-          "file": "18137418188502904-480.webp"
+          "file": "18204258826384657-480.webp"
         },
         {
           "width": 960,
-          "file": "18137418188502904-960.webp"
+          "file": "18204258826384657-960.webp"
         }
       ],
-      "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwBACdASoUABsAPu1srFEppaQiqAqpMB2JYwCvDDqJXAWqgJIa9iCDPAQV53KAAP7u1fwdZU1VSllpgUGW52fRV66zJ6TmtsWk8V1QxL2G71fDKWB+dXlZwZbN+HkRKMi29WvjNaUogJPeC7DcY+0ImMoWeOEMUBSBQXMD1ujIAAAA"
+      "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBQCdASoUABsAPu1iq1AppSOisBgIATAdiUAW97YG087AAgY/Hk/R2s1yCeThuhD0tG5Z/AAA/uSkFy0LXwAVAgRSNP3nI7yEKuawFWV1P+BjN/ICEXAax01EbEWCo4aTpE2MzYOl/QW7yOuh2ZfLxPDrjO7KcAA32AP68BBOynAHj1wSLmIuUP00JECPEWt/qpaSoTnLJ0jgDIZ72ZolE0JU8gnrU3VxlxAZAG24L474yLaXcZXc4o6AAA=="
     },
     {
-      "id": "18186908614427996",
-      "permalink": "https://www.instagram.com/p/DhClCbjn_D2/",
+      "id": "17969756871238931",
+      "permalink": "https://www.instagram.com/p/DhIYqMbn-Po/",
       "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-17T06:52:49+0000",
-      "caption": "Discover exquisite Premium Hand Block Print Bagru Suits",
-      "alt": "Discover exquisite Premium Hand Block Print Bagru Suits",
+      "timestamp": "2026-12-19T13:00:06+0000",
+      "caption": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves. · bottom · premium pure pashmina solid color.…",
+      "alt": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "variants": [
+        {
+          "width": 480,
+          "file": "17969756871238931-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "17969756871238931-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADwBACdASoUABsAPu1oqk+ppiOiKA1RMB2JZQDE2AxWeNyOh8POwtecVfFgTdJTF4AA/tuq1nqtIlY4W+te0Y3C1LC2bUQS/RQuLr5VE/K3WEzUZVHr596sN2hrBRtxNt5/zU2QZh2AejITE2eGk0RnPgrYJHg5WVDaZSMyp+5LDvPve/qsOROxDcOZruuFSikXgDNkE4P1pDS7JfH42wgA"
+    },
+    {
+      "id": "18134669512857776",
+      "permalink": "https://www.instagram.com/p/DhIXmPTn0Xy/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-19T12:50:49+0000",
+      "caption": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery lace on daman, sleeves and solid border on daman. · bottom · premium pure pashmina solid color.…",
+      "alt": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery lace on daman, sleeves and solid border on daman",
+      "width": 750,
+      "height": 1000,
+      "aspect": 0.75,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18134669512857776-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18134669512857776-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBQCdASoUABsAPu1sqk6ppqOiMBgIATAdiWUAwNwQMfg+RVRJc529razTpTQoJSAAAP7k7ahJnHCOqqh+uWAxcTx5ZkUpGG3OS1ZOGPazhnRZJCP4ZNtjIshYGQQM60WuTOGNp7K5TUyyzOacM1aey24KhRfjEtJS4mj7SGbq+m97aRbtsRwQ0C0gG5x9Rk+bb0AHvRE0tPpRPNpk6aNIsRAAAA=="
+    },
+    {
+      "id": "18098451665190471",
+      "permalink": "https://www.instagram.com/p/DhIM6U3H-fU/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-19T11:17:27+0000",
+      "caption": "Varsha top : tussar silk with heavy embroidery : bottom: super cotton solid : dupatta : banarsi woven with bandhan inspired print",
+      "alt": "Varsha top : tussar silk with heavy embroidery : bottom: super cotton solid : dupatta : banarsi woven with bandhan inspired print",
       "width": 1000,
-      "height": 993,
-      "aspect": 1.007,
+      "height": 703,
+      "aspect": 1.4225,
       "variants": [
         {
           "width": 480,
-          "file": "18186908614427996-480.webp"
+          "file": "18098451665190471-480.webp"
         },
         {
           "width": 960,
-          "file": "18186908614427996-960.webp"
+          "file": "18098451665190471-960.webp"
         }
       ],
-      "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwBACdASoUABQAPu1sqlGppaOiqAqpMB2JQAAFiCwYgofVyWaNMUZ0HvnR7zaAAPPAZj3H1XyQE1lD3MQcb+slHOA0OAQFdvVOjoIUq+SlfaYC8FjJATXm1AUkR1Tx9CCVnxI9ZQQ/z5dW8hgTCDJDNAaDEs/e0Hmsqg6eqLyGWqotj9vCsvW+pKG1VFFE8cd/owAA"
+      "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBACdASoUAA4APu1iqU2ppaOiMAgBMB2JbACdMoJYAQwAl/OUp+fdGME3zloAAP7wSiOACNPFXL7On9C8CyBB3cYeRwu0kTfbntai+49eCgAdtVDjlB0bUauZmFqvxVHF2GzJoc9tJ/nkV14KlS6iv80nFclfoHjwP7FN45dNlwEzToSKeuxqp0YN6hVjXgwmJxj1fP4MwUpotdtAXhyV4ZwAAA=="
     },
     {
-      "id": "18082184048724673",
-      "permalink": "https://www.instagram.com/p/Dg9YCDQHzEN/",
+      "id": "17903021793680895",
+      "permalink": "https://www.instagram.com/p/DhH8LLRn3aU/",
       "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-15T06:22:58+0000",
-      "caption": "Corduroy suits with muslin dupatta",
-      "alt": "Corduroy suits with muslin dupatta",
-      "width": 958,
-      "height": 1000,
-      "aspect": 0.958,
+      "timestamp": "2026-12-19T08:51:12+0000",
+      "caption": "Top - premium pure corduroy digital print with handwork on neck and elegant lace on sleeves and daman. - bottom premium pure corduroy solid. - dupatta - premium pure pashmina…",
+      "alt": "Top - premium pure corduroy digital print with handwork on neck and elegant lace on sleeves and daman",
+      "width": 1000,
+      "height": 750,
+      "aspect": 1.3333,
       "variants": [
         {
           "width": 480,
-          "file": "18082184048724673-480.webp"
+          "file": "17903021793680895-480.webp"
         },
         {
           "width": 960,
-          "file": "18082184048724673-960.webp"
+          "file": "17903021793680895-960.webp"
         }
       ],
-      "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASoUABUAPu1wr1KppiQiqAgBMB2JZAC06A+xJK9s0eNq1Kr8XRi5/zy/wAD6gF/gYz6C/0alIGVx1jTYmEvRU7tb7eE9L2iXc9dQZtV6E2NPzKchzMhLIxIkZFvkFDHluiqCjrCUNqwouXR/SIkeZgEA6QRuAChwuBsEGHYFJg79/71LO7MlpqdjhkgAAA=="
+      "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwCw7CBu8NTH+a6E2KfOpKAA/pQ+elI46v8oVmZ2+F27uCZj3f43XZKjVRHnrFYUoLWjGWFQG7gsDI9oXfZN6Nici4pO994ryNmEIzMILgx7RhUXWOMEd9wfVsU/UwZfRDyEoxNWdvL/GlFEy87WAAA="
     },
     {
-      "id": "18203942341384276",
-      "permalink": "https://www.instagram.com/p/Dg7eZVcnyv8/",
+      "id": "18198881656367026",
+      "permalink": "https://www.instagram.com/p/DhHy2g4H6qp/",
       "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-14T12:40:06+0000",
-      "caption": "Russian silk top with position print and hand work, with silk santoon bottom and chiffon dupatta with hand work and four side jacquard border lace",
-      "alt": "Russian silk top with position print and hand work, with silk santoon bottom and chiffon dupatta with hand work and four side jacquard border lace",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
+      "timestamp": "2026-12-19T07:29:44+0000",
+      "caption": "Top - premium pure corduroy digital print with handwork and lace on daman and sleeves. - bottom - premium pure corduroy solid. - dupatta - premium pure kanjivaram silk with…",
+      "alt": "Top - premium pure corduroy digital print with handwork and lace on daman and sleeves",
+      "width": 1000,
+      "height": 750,
+      "aspect": 1.3333,
       "variants": [
         {
           "width": 480,
-          "file": "18203942341384276-480.webp"
+          "file": "18198881656367026-480.webp"
         },
         {
           "width": 960,
-          "file": "18203942341384276-960.webp"
+          "file": "18198881656367026-960.webp"
         }
       ],
-      "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBQCdASoUABsAPu1sq08ppiOiMBgIATAdiUAToAGPScPC/Bz6mtYq/fqAMM+punYAAP7D+cj4drHZDEq/xd07OzOWHlCsK65WKYVXVocT4k4LjtLUiToa0uifnHfl8IyhFSIi1TWFmUgb/i7W+DntT/nWTlSO3qjLzJxfKMGWjFBODDoYojb3XcnxzMB82SAuHmYeNnS8S+htU+3RxuBJ7EgAAA=="
-    },
-    {
-      "id": "18118472594164121",
-      "permalink": "https://www.instagram.com/p/Dg61T8fn0RA/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-14T06:41:06+0000",
-      "caption": "*top:* premium pashmina jacquard with digital print or hand work and ready lace on daman or sleeve *bottom:* premium pashmina *dupatta:* premium pashmina jacquard with digital…",
-      "alt": "*top:* premium pashmina jacquard with digital print or hand work and ready lace on daman or sleeve *bottom:* premium pashmina *dupatta:* premium pashmina…",
-      "width": 750,
-      "height": 999,
-      "aspect": 0.7508,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18118472594164121-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18118472594164121-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBQCdASoUABsAPu1sqlEppaOiqAqpMB2JYgCuHBEdFeaDJIdIjKiQpKfwbjjZgzwAAP25irTfnYMU91RUlsWYgGwn1uoiHbjqstVEj0j7mEUDBJfxAqgUxNeZXqf1I5Q6yvxKbf2KEWQsTju9UFBEkepKr9K3CfKxhhjako5dIVL19bMUIxyU9S8n/rF0VBOBOY4POt1/n5ANAAA="
-    },
-    {
-      "id": "17967467460240365",
-      "permalink": "https://www.instagram.com/p/Dg46NGGn5NI/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-13T12:45:23+0000",
-      "caption": "Jamdani suits",
-      "alt": "Jamdani suits",
-      "width": 925,
-      "height": 1000,
-      "aspect": 0.925,
-      "variants": [
-        {
-          "width": 480,
-          "file": "17967467460240365-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "17967467460240365-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAADQBQCdASoUABYAPu1sqlEppaOiqAqpMB2JbACdMoR5jzVxVbcwBU+IXV2WpX2dDP/A0rkSL+OMAPa10QJQXs7RbNsUNykdrW3UGJjAC+1kH5w/kP2uafxkZngZv7MMPIzuIQW1z0i29fSnHKD4VNYpvejeoZiLt9M55AzSd6OGar4FdN/29aeBvI12mfSMAVIjjMtA8XbxUCXmSD3t+kaBV4pU8LF5TEo3N0Sau/adaichyWfyesV1Q1RoM+sKlE7JZuUS0joTu+wwSaAoJm9TnVSY0Dt0WkMO18mFTgwAAA=="
+      "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgC7AYuk1PSMokzbJ2/3HeAAAP7qlwHPfk7Z+b1K1egmdYNfyHgRH98aKWb8R3L9K7AqG0qUjJrDgn0T851jbVLalW8vR6Y1uIww/YlrvYs0zHW1p4BLm+Eri0TK4Af9Uhs+SMgmtZyzJ0fLsUsVdGpJqIAA"
     }
   ]
 }
