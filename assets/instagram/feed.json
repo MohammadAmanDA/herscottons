@@ -1,6 +1,28 @@
 {
-  "fetchedAt": "2026-12-25T21:24:11.511Z",
+  "fetchedAt": "2026-12-26T06:21:21.986Z",
   "posts": [
+    {
+      "id": "18085380398759344",
+      "permalink": "https://www.instagram.com/p/DhXj6Zxn3mq/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-25T10:27:02+0000",
+      "caption": "Soft handloom suits",
+      "alt": "Soft handloom suits",
+      "width": 879,
+      "height": 1000,
+      "aspect": 0.879,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18085380398759344-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18085380398759344-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBQCdASoUABcAPu1mqU2ppaQiMAgBMB2JaAC06dwA+gab98dPyqrkEgREalY8FMJZGviYQAD+6MmLcH+P40Afff+bU6AL1TO6CT1b8J3wdpFKWxEtHYJlaLtM4qIGF4WMuOGClIAyjovpk77QlUgnNYJ5btra61ymSEZbyjnruxOqHHXMqgQW6N300HcGHmc7qeX3D0Q7fzu+T0i09LCgRXSe93C+MASWZik5gAA="
+    },
     {
       "id": "18077356031499878",
       "permalink": "https://www.instagram.com/p/DhUuu1yn_Zt/",
@@ -110,28 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBACdASoUABsAPu1qsFAppaSiqAqpMB2JQBdgAYpAD2KIuR6FemL/St4+DeEyAAD8CGJOAzYE4ohXC+yNEADJHyjX6DUqDCDsfNr9XzIXp/HSno0mkIxpTs6b3ZNAVNy2YYVjwIxxq5YTgSubE7kdjZ6GRePtVmX0ILPWbUQpsJOkkLcm9nIOBtnFr7qpnyzQId6dhEPhOd04HmavlTaITye3W4vm1Kt1bfIAqKcQ1Vb9ee/W4H+8Bj1QAA=="
-    },
-    {
-      "id": "18076101533795716",
-      "permalink": "https://www.instagram.com/p/DhPpliMn6N3/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-22T08:42:42+0000",
-      "caption": "Top:- viscose corduroy pashmina print with designer work on daman & sleeve* bottom:*viscose pashmina* dupatta:*brasso print dupatta*",
-      "alt": "Top:- viscose corduroy pashmina print with designer work on daman & sleeve* bottom:*viscose pashmina* dupatta:*brasso print dupatta*",
-      "width": 750,
-      "height": 999,
-      "aspect": 0.7508,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18076101533795716-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18076101533795716-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBQCdASoUABsAPu1sqk6ppiOiMBgIATAdiUAX5wIU0Bq1TQod5x1T3W9zZepWq4XoAP6efV4SQ5Mo8uPPJAvnMjNVqUZC1onJd3fBzwi0unEsJv4Ya9zUtGzggU/1oiFhIGFA/1Zlls6RzMUqVTagKoP6yV1tqHsuNrl6qmN0H47EtLGzDjzZxCN+I5iZYX7bPaLGpBw+AAAA"
     }
   ]
 }
