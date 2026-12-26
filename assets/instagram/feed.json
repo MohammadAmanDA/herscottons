@@ -1,6 +1,94 @@
 {
-  "fetchedAt": "2026-12-26T20:14:27.195Z",
+  "fetchedAt": "2026-12-26T23:50:40.768Z",
   "posts": [
+    {
+      "id": "18686706448056467",
+      "permalink": "https://www.instagram.com/p/DhaWQmKnyyv/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-26T12:25:28+0000",
+      "caption": "Modal silk shibori suits",
+      "alt": "Modal silk shibori suits",
+      "width": 753,
+      "height": 999,
+      "aspect": 0.7538,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18686706448056467-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18686706448056467-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAQBgCdASoUABoAPu1gq1AppSOisBgIATAdiWYAnTLeCBAS4wHSrL7FukU8y1ohs/haLK7BMxQqjAAA/LFc8WQDSYvMrmHiVGkwi3nBGefN2Z64A5ElflgD+WObXruqv5m64aB93mw/p2+5KHu3xsByY+eJ8wxdE9pNp8CbRYkYu2trrFHSDhTlrzsjAESFDth6uWMqW/vMo+aT0pfNArPTjPBk5jbx4YiJCRF1IikgAA=="
+    },
+    {
+      "id": "18152964952587775",
+      "permalink": "https://www.instagram.com/p/DhZ_EQvn7XH/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-26T09:02:48+0000",
+      "caption": "Presenting an elegant 3-Piece Ikkat Woven Suit Set crafted beautiful traditional look. PRODUCT DETAILS Top Fabric: Premium Raw Silk Bottom Fabric: Shantoon Dupatta Fabric: Raw Silk",
+      "alt": "Presenting an elegant 3-Piece Ikkat Woven Suit Set crafted beautiful traditional look",
+      "width": 754,
+      "height": 1000,
+      "aspect": 0.754,
+      "variants": [
+        {
+          "width": 480,
+          "file": "18152964952587775-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "18152964952587775-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAADwBQCdASoUABsAPu1gp02ppSMiMAgBMB2JbACdMoJYAIHYW3+A/Tg83smQlO6uC0ubXS0r9H4igADLDovNTsul5s7FeOG04wN8oZa6Zb0qRaL72/21EJPzTOBS7LiqhosnEylFhQhC7Svr0mi3CIl3esdTQyil52ztMXvckU+cxb1XHf0SIYUhW6vH/IgBQO7xCZdYrKVgOjHY3Qb9cpMcNqlBfqfAPKKAZ2WG/tIivyiDsi4jZulLOEBUYzz7yuRxDEKJD0QZgdO0JSQGJ0W9hfCWHB+PbaNqSGmRQKdcN0jVx+r5pjAEaSHCw6d/6deYHrVCxQR6Gm5mkSAAAA=="
+    },
+    {
+      "id": "17997037442859732",
+      "permalink": "https://www.instagram.com/p/DhZ6EWKH-EM/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-26T08:19:07+0000",
+      "caption": "Fine quality cotton suits",
+      "alt": "Fine quality cotton suits",
+      "width": 854,
+      "height": 1000,
+      "aspect": 0.854,
+      "variants": [
+        {
+          "width": 480,
+          "file": "17997037442859732-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "17997037442859732-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBQCdASoUABgAPu1mrE+ppSQiMBgIATAdiUATplA1/8AvKPjD8E+VaOYiJ5bvcQ17F4xAAJ5ZTGQUaEPgrAPq0oSNIkPk4E7TFCqqMWscxtC+JetWKOY1X8/blYH4y47IOr+1jSfLvcoq0O1fR5VmRIdM2yPz7ldxw5kVIPCOWrxJh6oP59Ur51+NsMJhSwqolRI7AAA="
+    },
+    {
+      "id": "17877491655643929",
+      "permalink": "https://www.instagram.com/p/DhZzKo6nwnm/",
+      "type": "CAROUSEL_ALBUM",
+      "timestamp": "2026-12-26T07:18:49+0000",
+      "caption": "Handloom suits with patola border",
+      "alt": "Handloom suits with patola border",
+      "width": 1000,
+      "height": 798,
+      "aspect": 1.2531,
+      "variants": [
+        {
+          "width": 480,
+          "file": "17877491655643929-480.webp"
+        },
+        {
+          "width": 960,
+          "file": "17877491655643929-960.webp"
+        }
+      ],
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABwBACdASoUABAAPu1iqU2ppaQiMAgBMB2JYgC7MoMggEPS7UISFW62tFBoQAD8eKohK4ZsYqF8Bfdqa6zS3STbv8Q6JW8cLMtQuC+EAduksjgqz98wD6HBQwwDYszRN11LylyxP1M5kSQsumvV6p47H+mJSiz1vNNQAA=="
+    },
     {
       "id": "18085380398759344",
       "permalink": "https://www.instagram.com/p/DhXj6Zxn3mq/",
@@ -44,94 +132,6 @@
         }
       ],
       "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBQCdASoUABsAPu1qqU8ppiOiMBgIATAdiUAU4uXXc7CLFlPvKfYZ0YNWTYETmHlbmdLHgc/noAD+5zwMwJk1tWkP+XIcCaAsdPuzEUUO6TtY76J0X5HdSNp7sWHCMbM1BO3WWZhblzrKevc3g5pGDLVL9mjke7VrW2VTJJ5/brU4hd8srRAOctdHtQspGi98vWLHytttNU1KQzWj/Vr4HKST1Cut5o6zbTyNN26HKZtvlRi3ITfGHUo9zxNolUBg4bPevKfKsDrQBzA2kwAA"
-    },
-    {
-      "id": "17948540463379821",
-      "permalink": "https://www.instagram.com/p/DhSj6YyH8qz/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-23T11:50:50+0000",
-      "caption": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves. · bottom · premium pure pashmina solid color.…",
-      "alt": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "17948540463379821-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "17948540463379821-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASoUABsAPu1sqlEppaOiqAqpMB2JZQDMWywA2f5RhOvBR99uUlkAFp+AAP7m6d21O/g1Az6XtCgxb/KqWt8pBg4RrrHOeRmF7P7TUiWWsnXLyer3eUWYliVHx3Mh8mxTPkl2ZkrKayBazcmmyvlDqSw9UPqo0eMZmQXgAIFVEWTnMrRQVR4CB/jG2qC7vAZ7PK8oAAAA"
-    },
-    {
-      "id": "18115152328946179",
-      "permalink": "https://www.instagram.com/p/DhQHGJ-H7Ct/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-22T13:00:33+0000",
-      "caption": "*Top :- Kanjivaram Silk Position Ptd* *Bottom:- Crepe Dyed* *Dupatta:- Jacquard Pallu Position Ptd*",
-      "alt": "*Top :- Kanjivaram Silk Position Ptd* *Bottom:- Crepe Dyed* *Dupatta:- Jacquard Pallu Position Ptd*",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18115152328946179-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18115152328946179-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAAAwBgCdASoUABsAPu1qqk8ppiOiMBgIATAdiWQAuzKDOgNIxOEcHgLL0jTxVy5qIg6RE08WgDbwOpSAAP7n3lBI5H8R2uRc3UBKCB1dfbLnGKtLep2xNyw/stWmzrvqa6t6Epou9yxma+KCU0sqMknfOY1stDHRH7qk51ohow+HfBkWLfwgenXfWOB+b9arDXs7a9Vk/otpJnPESccla/Eobf8XZ+7Du4Ffi3jCl/J0p+bAhVwxGIkYoaJF1LB98B7A1+A6vSQ4BtNVlkS7TrSfUTpwYICYSwJhmfM36Dv5IQwS98wWfM+EwiZbQ5vw+5AAAA=="
-    },
-    {
-      "id": "18445148719148479",
-      "permalink": "https://www.instagram.com/p/DhP2rS9H10Q/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-22T10:37:05+0000",
-      "caption": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves. · bottom · premium pure pashmina solid color.…",
-      "alt": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "18445148719148479-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "18445148719148479-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBQCdASoUABsAPu1mrE+ppaQiMBgIATAdiWMAv1k2AXx+HumPjgi3EuGnWvmSIGtoZ7TQAP6+a2bWiTLOTZebHYpik4h34pwTg1L7ODNnsE5uNIf6qxQbIDLdmc0R1GQ2mBljBHQdk32SSDbMvHVdFgm0ILy8AgKW2NTpoDAf+ITaEm+cTRew5BYR/os9XW4GsDuIACbFpt/dDYMIK6q0IBitxrhqOaGB/w1gg9Wxmp2jqAA="
-    },
-    {
-      "id": "17972318397236511",
-      "permalink": "https://www.instagram.com/p/DhP1-uYn0_0/",
-      "type": "CAROUSEL_ALBUM",
-      "timestamp": "2026-12-22T10:31:00+0000",
-      "caption": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves. · bottom · premium pure pashmina solid color.…",
-      "alt": "Ganga · top · premium pure pashmina solid color with embroidery, embroidery on daman, sleeves, solid border on daman & sleeves",
-      "width": 750,
-      "height": 1000,
-      "aspect": 0.75,
-      "variants": [
-        {
-          "width": 480,
-          "file": "17972318397236511-480.webp"
-        },
-        {
-          "width": 960,
-          "file": "17972318397236511-960.webp"
-        }
-      ],
-      "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBACdASoUABsAPu1qsFAppaSiqAqpMB2JQBdgAYpAD2KIuR6FemL/St4+DeEyAAD8CGJOAzYE4ohXC+yNEADJHyjX6DUqDCDsfNr9XzIXp/HSno0mkIxpTs6b3ZNAVNy2YYVjwIxxq5YTgSubE7kdjZ6GRePtVmX0ILPWbUQpsJOkkLcm9nIOBtnFr7qpnyzQId6dhEPhOd04HmavlTaITye3W4vm1Kt1bfIAqKcQ1Vb9ee/W4H+8Bj1QAA=="
     }
   ]
 }
